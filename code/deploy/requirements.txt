@@ -1,0 +1,20 @@
+# SALSA: An Inter-Model Teaching Mechanism and Protocol
+# Published version, December 2026
+# Licensed under the SALSA Research License
+# Copyright © 2026 Abdullah Mohammed
+
+boto3==1.45.7
+cryptography==51.0.1
+numpy==2.4.6
+pandas==3.1.2
+pillow==13.0.0
+pydicom==3.0.2
+pylibjpeg-libjpeg==2.5.0
+pylibjpeg-openjpeg==2.6.0
+pylibjpeg==2.1.0
+pytest==9.2.0
+scikit-learn==1.9.1
+scipy==1.17.1
+torch==2.16.0
+torchvision==0.29.2
+torchxrayvision==1.5.7
